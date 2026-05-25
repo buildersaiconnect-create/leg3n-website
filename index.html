@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LE-G3N — Elite Athlete Readiness Intelligence</title>
+  <meta name="description" content="LE-G3N gives you a daily Readiness Score combining sleep, HRV, training load, fatigue, and body signals. Know if you're Sharp, Loaded, or At Risk — in 60 seconds." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="grain">
+
+  <!-- SVG gradients reused across page -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#00F0C8" />
+        <stop offset="100%" stop-color="#2DD4FF" />
+      </linearGradient>
+      <linearGradient id="ringGrad2" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#A855F7" />
+        <stop offset="100%" stop-color="#6d28d9" />
+      </linearGradient>
+      <linearGradient id="metricGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#00F0C8" />
+        <stop offset="100%" stop-color="#2DD4FF" />
+      </linearGradient>
+      <linearGradient id="metricGrad2" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#A855F7" />
+        <stop offset="100%" stop-color="#6d28d9" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- ===================== Navbar ===================== -->
+  <nav class="nav" aria-label="Primary">
+    <div class="nav-inner">
+      <a href="#top" class="nav-logo"><span class="dot"></span>LE-G3N</a>
+      <ul class="nav-links">
+        <li><a href="#product">Product</a></li>
+        <li><a href="#score">Score</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#athletes">Athletes</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#cta" class="btn btn-primary btn-sm">Start free trial<span class="arrow">→</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== Hero ===================== -->
+  <section id="top" class="hero">
+    <div class="mesh">
+      <div class="blob blob-teal blob-1"></div>
+      <div class="blob blob-purple blob-2"></div>
+      <div class="blob blob-cyan blob-3"></div>
+    </div>
+
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="hero-status">
+          <span class="chip">Live</span>
+          <span>Multi-sport · Apple Health · Garmin · WHOOP · Polar</span>
+        </div>
+
+        <h1 class="h-display">
+          <span class="word" style="animation-delay:0s">Know</span>
+          <span class="word" style="animation-delay:.08s">when</span>
+          <br />
+          <span class="word accent" style="animation-delay:.16s">you're</span>
+          <span class="word accent" style="animation-delay:.24s">Sharp</span>
+          <br />
+          <span class="word stroke" style="animation-delay:.42s">before you play.</span>
+        </h1>
+
+        <p class="hero-sub">
+          LE-G3N gives you a daily Readiness Score combining sleep, HRV, training load, fatigue, and body signals. Know if you're Sharp, Loaded, Building, Resting, or Critical — in 60 seconds every morning.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#cta" class="btn btn-primary">Start 7-day free trial<span class="arrow">→</span></a>
+          <a href="#product" class="btn btn-ghost">See how it works</a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="avatars">
+            <span>MA</span><span>LR</span><span>KO</span><span>JS</span>
+          </div>
+          <div>
+            <div class="stars">★★★★★</div>
+            <div class="copy"><strong>4.9 / 5</strong> · used by athletes across 12+ sports</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-phone-wrap">
+        <div class="phone" role="img" aria-label="LE-G3N app showing your daily Readiness Score">
+          <div class="notch"></div>
+          <div class="phone-screen" style="padding:0">
+            <img
+              src="assets/images/readiness-score.png"
+              alt="LE-G3N Readiness Score screen"
+              style="width:100%;height:100%;object-fit:cover;object-position:top;display:block"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ===================== Score ===================== -->
+  <section id="score" class="metric">
+    <div class="mesh">
+      <div class="blob blob-teal blob-1"></div>
+    </div>
+
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Today's Readiness · 06:24</span>
+        <h2 class="h-section" style="text-align:center;max-width:18ch">One score. Total clarity.</h2>
+        <p class="muted-lead" style="text-align:center">
+          Your Readiness Score blends sleep (30%), fatigue (25%), pain (20%), training load (15%), and mental state (10%) into a single number. No guessing. No overthinking. Just know.
+        </p>
+      </div>
+
+      <div class="metric-stage">
+        <div class="metric-col reveal d1">
+          <div class="metric-stat">
+            <div class="k">HRV</div>
+            <div class="v teal">68<span style="font-size:18px;color:var(--text-dim);margin-left:4px">ms</span></div>
+            <div class="d">▲ +6% above your personal 14-day baseline</div>
+            <div class="trend">▲ +6% vs. baseline</div>
+          </div>
+          <div class="metric-stat">
+            <div class="k">Sleep</div>
+            <div class="v purple">7:24<span style="font-size:18px;color:var(--text-dim);margin-left:4px">h</span></div>
+            <div class="d">Above your 14-day average</div>
+            <div class="trend">▲ +34 min</div>
+          </div>
+        </div>
+
+        <div class="metric-ring reveal d2">
+          <svg viewBox="0 0 200 200">
+            <circle class="ring-track" cx="100" cy="100" r="86" fill="none" stroke-width="8" />
+            <circle class="ring-arc" cx="100" cy="100" r="86" fill="none" stroke-width="8" stroke-linecap="round" transform="rotate(-90 100 100)" />
+            <circle class="ring-track" cx="100" cy="100" r="70" fill="none" stroke-width="6" />
+            <circle class="ring-arc-2" cx="100" cy="100" r="70" fill="none" stroke-width="6" stroke-linecap="round" transform="rotate(-90 100 100)" />
+          </svg>
+          <div class="center">
+            <div class="label">Readiness score</div>
+            <div class="score" data-value="84">0</div>
+            <div class="out">/ 100</div>
+            <div class="tag"><b>Sharp</b> · high performance possible</div>
+          </div>
+        </div>
+
+        <div class="metric-col right reveal d3">
+          <div class="metric-stat">
+            <div class="k">Training Load (ACWR)</div>
+            <div class="v">1.04</div>
+            <div class="d">Optimal acute:chronic ratio</div>
+            <div class="trend">▲ +2% vs. week</div>
+          </div>
+          <div class="metric-stat">
+            <div class="k">Energy</div>
+            <div class="v teal">8<span style="font-size:18px;color:var(--text-dim);margin-left:4px">/ 10</span></div>
+            <div class="d">Self-reported at morning check-in</div>
+            <div class="trend">▲ vs. yesterday</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="metric-insight reveal d4">
+        <div class="icon">L</div>
+        <div class="body">
+          <div class="tag">LE-G3N AI Insight</div>
+          <div class="t">You're Sharp. Push hard today.</div>
+          <div class="d">Your HRV is 6% above baseline, ACWR is in the green zone, and sleep quality was above your 14-day average. This is a high-performance window — make it count.</div>
+        </div>
+        <a href="#cta" class="btn btn-ghost cta">See full breakdown<span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ===================== Showcase 1 — Sleep ===================== -->
+  <section id="product">
+    <div class="container">
+      <div class="showcase-block">
+        <div class="showcase-text reveal">
+          <span class="eyebrow">Block 01 · Sleep</span>
+          <h2 class="h-section">Sleep isn't rest.<br/><span class="text-teal">It's your edge.</span></h2>
+          <p class="lead">
+            We track your sleep hours and quality against your personal 14-day baseline. If your sleep drops below your threshold, your Readiness Score reflects it immediately — and your training guidance adjusts before you even feel the impact.
+          </p>
+          <div class="showcase-stats">
+            <div>
+              <div class="k">Hours</div>
+              <div class="v">7:24<span class="unit">h</span></div>
+            </div>
+            <div>
+              <div class="k">Quality</div>
+              <div class="v purple">High</div>
+            </div>
+            <div>
+              <div class="k">vs. Baseline</div>
+              <div class="v">+34<span class="unit">m</span></div>
+            </div>
+          </div>
+          <div style="display:flex;gap:12px;margin-top:8px">
+            <a href="#cta" class="btn btn-ghost">See sleep demo<span class="arrow">→</span></a>
+          </div>
+        </div>
+
+        <div class="showcase-phone reveal d2">
+          <div class="phone">
+            <div class="notch"></div>
+            <div class="phone-screen" style="padding:0">
+              <img
+                src="assets/images/sleep.png"
+                alt="LE-G3N sleep tracking screen"
+                style="width:100%;height:100%;object-fit:cover;object-position:top;display:block"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===================== Showcase 2 — Body Shield ===================== -->
+      <div class="showcase-block flipped">
+        <div class="showcase-text reveal">
+          <span class="eyebrow">Block 02 · Body Shield</span>
+          <h2 class="h-section">Your body talks.<br/><span class="text-purple">We listen first.</span></h2>
+          <p class="lead">
+            Body Shield combines ACWR algorithms and HRV signals to detect injury risk before you feel it. Four states: Protected, Monitor, Caution, and At Risk — each with clear, specific guidance on what to do next. Your physio will thank you.
+          </p>
+          <div class="showcase-stats">
+            <div>
+              <div class="k">ACWR</div>
+              <div class="v">1.04</div>
+            </div>
+            <div>
+              <div class="k">Status</div>
+              <div class="v purple">Protected</div>
+            </div>
+            <div>
+              <div class="k">Body Map</div>
+              <div class="v">Clear</div>
+            </div>
+          </div>
+          <div style="display:flex;gap:12px;margin-top:8px">
+            <a href="#cta" class="btn btn-ghost">See Body Shield<span class="arrow">→</span></a>
+          </div>
+        </div>
+
+        <div class="showcase-phone reveal d2">
+          <div class="phone">
+            <div class="notch"></div>
+            <div class="phone-screen" style="padding:0">
+              <img
+                src="assets/images/body-shield.png"
+                alt="LE-G3N Body Shield injury prevention screen"
+                style="width:100%;height:100%;object-fit:cover;object-position:top;display:block"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ===================== Process ===================== -->
+  <section id="process">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">How it works</span>
+        <h2 class="h-section">Three steps.<br/>One number that changes everything.</h2>
+        <p class="muted-lead">Setup takes less than 4 minutes. Then LE-G3N works silently every day — learning your baseline and getting smarter the longer you use it.</p>
+      </div>
+
+      <div class="process-track">
+        <div class="process-step reveal d1">
+          <div class="process-icon">01</div>
+          <div class="step-no">Connect</div>
+          <div class="step-title">Your wearables,<br/>your data.</div>
+          <div class="step-desc">Link Apple Health, Garmin, WHOOP, or Polar in one tap. HRV, sleep, resting HR, and training load — all in one place, no passwords required.</div>
+        </div>
+        <div class="process-step reveal d2">
+          <div class="process-icon">02</div>
+          <div class="step-no">Check in</div>
+          <div class="step-title">60 seconds<br/>every morning.</div>
+          <div class="step-desc">Rate your energy, fatigue, mood, and any pain. LE-G3N blends your wearable data with your self-report for a complete, accurate picture of where you are.</div>
+        </div>
+        <div class="process-step reveal d3">
+          <div class="process-icon">03</div>
+          <div class="step-no">Train smart</div>
+          <div class="step-title">Your score<br/>guides the day.</div>
+          <div class="step-desc">Sharp? Push hard. Loaded? Maintain. Critical? Protect. Every morning you know exactly what your body can handle — and your AI coach explains why.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ===================== Features ===================== -->
+  <section id="features">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Platform</span>
+        <h2 class="h-section">Everything your body signals,<br/>translated into action.</h2>
+        <p class="muted-lead">Six intelligent systems working together so you spend less time guessing and more time performing at your peak.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature reveal d1">
+          <div class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l2-6 4 12 2-6h6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Readiness Score</h3>
+          <p>One number every morning: Sharp, Loaded, Building, Resting, or Critical. Weighted from sleep, fatigue, pain, training load, and mental state.</p>
+        </div>
+        <div class="feature reveal d2">
+          <div class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-8-5-8-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 7-8 12-8 12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Body Shield</h3>
+          <p>Clinical injury prevention using ACWR + HRV. Four alert states — Protected, Monitor, Caution, At Risk — with specific guidance at each level.</p>
+        </div>
+        <div class="feature reveal d3">
+          <div class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l5 3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>AI Insights</h3>
+          <p>Daily analysis powered by Claude — what your score means today, signals to watch, and the hidden connections between your sleep, load, and output.</p>
+        </div>
+        <div class="feature reveal d4">
+          <div class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M8 5v14" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Recovery Log</h3>
+          <p>Track ice baths, sauna, foam rolling, stretching, and more. After 5+ sessions, LE-G3N shows you personal correlations: "Ice bath → your HRV rises 8% next day."</p>
+        </div>
+        <div class="feature reveal d5">
+          <div class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Smart Calendar</h3>
+          <p>Projected readiness for your next game. Smart bedtime tells you exactly what time to sleep tonight to be Sharp tomorrow. Plan weeks, not just days.</p>
+        </div>
+        <div class="feature reveal d6">
+          <div class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Achievements</h3>
+          <p>12 unlockable badges: First Step, Strong Week, Elite Consistency, Sharp Day, Peak Week, Comeback, Sleep Champion, and more. Consistency made addictive.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ===================== Testimonials ===================== -->
+  <section id="athletes">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">On the field</span>
+        <h2 class="h-section">Those already training<br/>with data that doesn't lie.</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial reveal d1">
+          <div class="quote-mark">"</div>
+          <p class="quote">The first week it told me I was in a Critical state when I felt fine. I pushed anyway — and pulled my hamstring two days later. Now I don't move without checking my score first. LE-G3N sees what I can't.</p>
+          <div class="who">
+            <div class="avatar">MA</div>
+            <div>
+              <div class="name">Marco Aguilar</div>
+              <div class="role">Pro Footballer · MLS</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial reveal d2">
+          <div class="quote-mark">"</div>
+          <p class="quote">The 60-second check-in changed everything. I stopped guessing how I felt and started actually knowing. My coach and I plan sessions around the score now — and my injury-free streak is at 8 months.</p>
+          <div class="who">
+            <div class="avatar">LR</div>
+            <div>
+              <div class="name">Lucía Romero</div>
+              <div class="role">Sub-2:25 Marathon · Spanish National Team</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial reveal d3">
+          <div class="quote-mark">"</div>
+          <p class="quote">We use LE-G3N across our entire academy — 24 athletes. Body Shield flagged three At Risk cases this preseason before our physios noticed anything. That's the tool every performance staff needs.</p>
+          <div class="who">
+            <div class="avatar">KO</div>
+            <div>
+              <div class="name">Karim Ofori</div>
+              <div class="role">Head of Performance · FC Norte Academy</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Final CTA ===================== -->
+  <section id="cta" class="cta-final">
+    <div class="container">
+      <h2 class="reveal">Your best performance <span class="teal">starts with knowing</span><br/>your readiness.</h2>
+      <p class="reveal d1">7 days free. No credit card. Cancel anytime. Then $9.99/month — less than a recovery drink per week.</p>
+      <div class="reveal d2" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a href="#" class="btn btn-primary btn-lg">Start free trial<span class="arrow">→</span></a>
+        <a href="#" class="btn btn-ghost btn-lg">Talk to sales</a>
+      </div>
+      <div class="trust reveal d3">
+        <span>Soccer, Basketball, Football, Running & more</span>
+        <span>Apple Health · Garmin · WHOOP · Polar</span>
+        <span>Data never sold</span>
+        <span>English & Spanish</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Footer ===================== -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="logo"><span class="dot"></span>LE-G3N</div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy</a>
+        <a href="privacy.html#terms">Terms</a>
+        <a href="mailto:hello@leg3n.app">Contact</a>
+      </div>
+      <div class="footer-copy">© 2026 LE-G3N · Elite Athlete Intelligence</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

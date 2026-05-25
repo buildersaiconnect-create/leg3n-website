@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — LE-G3N</title>
+  <meta name="description" content="How LE-G3N collects, processes, and protects your physiological data." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="grain">
+
+  <!-- Background mesh -->
+  <div class="mesh" style="position:fixed;inset:0;z-index:0;">
+    <div class="blob blob-teal" style="width:700px;height:700px;top:-220px;left:-200px;opacity:0.25;animation:drift1 26s ease-in-out infinite"></div>
+    <div class="blob blob-purple" style="width:560px;height:560px;bottom:-180px;right:-160px;opacity:0.18;animation:drift2 30s ease-in-out infinite"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="nav" aria-label="Primary">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span class="dot"></span>LE-G3N</a>
+      <ul class="nav-links">
+        <li><a href="index.html#product">Product</a></li>
+        <li><a href="index.html#process">Process</a></li>
+        <li><a href="index.html#athletes">Athletes</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="index.html" class="btn btn-ghost btn-sm">← Back to home</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="privacy-wrap">
+    <span class="eyebrow">Legal document · v3.2</span>
+    <h1>Privacy<br/>Policy.</h1>
+    <div class="updated">Updated · March 12, 2026</div>
+
+    <p>At LE-G3N we build readiness intelligence from deeply intimate data: your heart, your sleep, your nervous system, your training load. This policy explains — without asterisks or hedging — what we collect, what we do with it, and what we will never do.</p>
+
+    <h2><span class="num">01</span>What data we collect</h2>
+    <p>For LE-G3N to work, we sync the following signals from your Apple Watch through Apple's HealthKit framework:</p>
+    <ul>
+      <li>Instantaneous, resting, and variable heart rate (HRV / RMSSD).</li>
+      <li>Sleep stages and duration, latency, wake events, and nighttime movement.</li>
+      <li>Skin temperature during the night.</li>
+      <li>Blood oxygen saturation (SpO₂) and respiratory rate.</li>
+      <li>Physical activity: steps, active calories, workout sessions.</li>
+      <li>Basic device metadata: model, watchOS version, time zone.</li>
+    </ul>
+    <p>We do not request or store your name, address, phone number, or any external identifier beyond your account email.</p>
+
+    <h2><span class="num">02</span>Where your data lives</h2>
+    <p>By default, 100% of your physiological information is processed <strong>on your device</strong>. LE-G3N's inference models run locally on your iPhone using Core ML — we do not send your heartbeats to any server to calculate your Recovery Score.</p>
+    <p>If you enable cross-device sync (an optional feature), your data is end-to-end encrypted with a key derived from your Apple account before leaving the phone. LE-G3N cannot read its contents even with administrative server access.</p>
+
+    <h2><span class="num">03</span>How we use what we collect</h2>
+    <ul>
+      <li>Calculate your Recovery Score, circadian window, and smart load.</li>
+      <li>Detect patterns of fatigue, overtraining, and injury risk.</li>
+      <li>Generate daily recommendations and taper plans.</li>
+      <li>Improve model accuracy — exclusively with aggregated, anonymous data that you explicitly approve in Settings.</li>
+    </ul>
+
+    <h2><span class="num">04</span>What we will never do</h2>
+    <p>Some limits are non-negotiable.</p>
+    <ul>
+      <li>We will never sell, rent, or trade your data with advertisers, insurers, employers, or federations.</li>
+      <li>We will never share your metrics with your coach or club without your explicit, revocable activation.</li>
+      <li>We will never use your data to train third-party models.</li>
+      <li>We will never request access to photos, contacts, continuous location, or any sensor we don't need.</li>
+    </ul>
+
+    <h2><span class="num">05</span>Your rights</h2>
+    <p>Under GDPR and UK GDPR, you can at any time:</p>
+    <ul>
+      <li>Export your full history in JSON format from Settings → Data → Export.</li>
+      <li>Request complete and irreversible deletion of your account and any aggregated copies.</li>
+      <li>Correct the email address or chronotype associated with your account.</li>
+      <li>Revoke consent for anonymous aggregated use to improve the model.</li>
+    </ul>
+    <p>These operations are completed within 24 hours and receive cryptographic confirmation.</p>
+
+    <h2><span class="num">06</span>Processors we use</h2>
+    <p>Keeping the app running requires a few very specific providers. All sign data processing clauses compliant with GDPR:</p>
+    <ul>
+      <li><strong>Apple Inc.</strong> — distribution via App Store, HealthKit, Sign in with Apple.</li>
+      <li><strong>Stripe Payments Europe</strong> — payment processing, within their European region.</li>
+      <li><strong>Cloudflare</strong> — secure delivery of the marketing page you're reading right now.</li>
+    </ul>
+
+    <h2 id="terms"><span class="num">07</span>Changes and notices</h2>
+    <p>If we change anything material in this policy, we'll notify you at least 30 days in advance through the app itself and by email. Historical versions remain available in our public GitHub repository.</p>
+
+    <div class="legal-card">
+      <div class="label">Data controller</div>
+      <div style="font-size:15px;color:var(--text);margin-top:8px;line-height:1.6">
+        LE-G3N LABS, S.L.<br/>
+        Calle Velázquez 26, 4º · 28001 Madrid, Spain<br/>
+        CIF B-12345678
+      </div>
+      <div class="label" style="margin-top:18px">DPO contact</div>
+      <div class="email">dpo@leg3n.app</div>
+    </div>
+
+    <div style="margin-top:60px;display:flex;gap:12px;flex-wrap:wrap">
+      <a href="index.html" class="btn btn-primary">← Back to LE-G3N</a>
+      <a href="mailto:dpo@leg3n.app" class="btn btn-ghost">Email the DPO</a>
+    </div>
+  </main>
+
+  <footer style="position:relative;z-index:2">
+    <div class="container footer-inner">
+      <div class="logo"><span class="dot"></span>LE-G3N</div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy</a>
+        <a href="privacy.html#terms">Terms</a>
+        <a href="mailto:hello@leg3n.app">Contact</a>
+      </div>
+      <div class="footer-copy">© 2026 LE-G3N LABS · Madrid · Lisbon</div>
+    </div>
+  </footer>
+</body>
+</html>
